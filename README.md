@@ -6,8 +6,6 @@ The primary goal of this project was to understand AWS networking fundamentals s
 
 This project focuses on infrastructure and networking architecture rather than application development.
 
----
-
 ## Project Objective
 
 The objective of this project was to:
@@ -20,8 +18,6 @@ The objective of this project was to:
 - Deploy and access a web application inside the custom network
 
 This project helped strengthen understanding of AWS networking and infrastructure-level configuration.
-
----
 
 ## Architecture Overview
 
@@ -36,8 +32,6 @@ The architecture consists of:
 - IAM Role attached to EC2 for secure S3 access
 - Web application running on EC2
 
----
-
 ## AWS Services Used
 
 - Amazon VPC
@@ -48,8 +42,6 @@ The architecture consists of:
 - Amazon EC2
 - IAM Role
 - Amazon S3
-
----
 
 ## Implementation Steps
 
@@ -64,8 +56,6 @@ The architecture consists of:
 9. Attached an IAM role to the EC2 instance.
 10. Deployed and accessed the web application successfully.
 
----
-
 ## Key Learnings
 
 - Understanding how CIDR blocks define IP address ranges.
@@ -76,8 +66,6 @@ The architecture consists of:
 - How EC2 interacts with other AWS services inside a VPC.
 - How to troubleshoot networking issues when an application is not accessible.
 
----
-
 ## Future Enhancements
 
 - Add a private subnet and move database layer to private network
@@ -85,8 +73,6 @@ The architecture consists of:
 - Add Application Load Balancer
 - Configure Auto Scaling
 - Convert to a 3-tier architecture
-
----
 
 ## Conclusion
 
